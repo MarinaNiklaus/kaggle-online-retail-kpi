@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw data (not tracked)
+data/raw/*
+!data/raw/.gitkeep
+
+# OS
+.DS_Store
